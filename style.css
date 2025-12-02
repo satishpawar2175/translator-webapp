@@ -1,0 +1,81 @@
+:root{
+  --bg:#0f1724;
+  --card:#0b1220;
+  --accent:#7dd3fc;
+  --text:#e6eef8;
+  --muted:#9aa7b6;
+  --glass: rgba(255,255,255,0.04);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  background: linear-gradient(180deg, #071024 0%, #081022 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+.container{
+  width:100%;
+  max-width:920px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:14px;
+  padding:24px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+header h1{margin:0;font-size:24px;letter-spacing:-0.4px}
+.subtitle{margin:4px 0 18px;color:var(--muted)}
+
+.controls{display:flex;flex-direction:column;gap:12px}
+.selects{display:flex;gap:12px}
+label{display:flex;flex-direction:column;font-size:13px;color:var(--muted)}
+select{
+  padding:8px 10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);
+  background:var(--glass);color:var(--text);margin-top:6px;
+}
+
+textarea{
+  width:100%;
+  padding:12px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.04);
+  background: rgba(0,0,0,0.18);
+  color:var(--text);
+  resize:vertical;
+  font-size:15px;
+  line-height:1.5;
+}
+
+.actions{
+  display:flex;
+  gap:8px;
+  justify-content:flex-end;
+  margin-top:6px;
+}
+
+button{
+  padding:10px 14px;border-radius:10px;border:0;background:var(--accent);
+  color:#04263b;font-weight:600;cursor:pointer;
+  box-shadow: 0 6px 18px rgba(29,78,120,0.12);
+}
+
+button.muted{
+  background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.03);
+}
+
+.output{margin-top:18px}
+.output h2{margin:0 0 8px 0;font-size:16px;color:var(--muted)}
+.meta{margin-top:8px;color:var(--muted);font-size:13px}
+.loader{font-size:14px;color:var(--accent)}
+.hidden{display:none}
+
+footer{margin-top:18px;color:var(--muted);font-size:12px;text-align:center}

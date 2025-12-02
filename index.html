@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>English ↔ Hindi Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Translator</h1>
+      <p class="subtitle">English ↔ Hindi — powered by Hugging Face models & FastAPI</p>
+    </header>
+
+    <section class="controls">
+      <div class="selects">
+        <label>
+          From
+          <select id="sourceSelect">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </label>
+
+        <label>
+          To
+          <select id="targetSelect">
+            <option value="hi">Hindi</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+      </div>
+
+      <textarea id="inputText" placeholder="Enter text to translate..." rows="6"></textarea>
+
+      <div class="actions">
+        <button id="translateBtn">Translate</button>
+        <button id="clearBtn" class="muted">Clear</button>
+      </div>
+    </section>
+
+    <section class="output">
+      <h2>Translation</h2>
+      <div id="loader" class="loader hidden">Translating…</div>
+      <textarea id="outputText" readonly rows="6" placeholder="Translation will appear here"></textarea>
+      <div id="meta" class="meta"></div>
+    </section>
+
+    <footer>
+      <small>Backend: FastAPI • Models: Helsinki-NLP/opus-mt-en-hi & hi-en</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
