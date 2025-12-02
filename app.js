@@ -10,7 +10,7 @@ const meta = document.getElementById("meta");
 
 // API base - if backend is served from same host, adjust accordingly.
 // Example: when running uvicorn on localhost:8000, use that:
-const API_BASE = "http://127.0.0.1:8000";
+const API_URL = "https://translator-backend-b552.onrender.com";
 
 translateBtn.addEventListener("click", async () => {
   const text = inputText.value.trim();
@@ -63,3 +63,4 @@ clearBtn.addEventListener("click", () => {
   outputText.value = "";
   meta.textContent = "";
 });
+
